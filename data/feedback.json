@@ -1,0 +1,198 @@
+[
+  {
+    "id": 1,
+    "text": "Love the new onboarding flow — much clearer than before.",
+    "channel": "in_app"
+  },
+  {
+    "id": 2,
+    "text": "Checkout failed twice today with card errors. Frustrating.",
+    "channel": "support"
+  },
+  {
+    "id": 3,
+    "text": "App feels slower after the update, especially on the home screen.",
+    "channel": "store_review"
+  },
+  {
+    "id": 4,
+    "text": "Great feature for power users. Nice work.",
+    "channel": "twitter"
+  },
+  {
+    "id": 5,
+    "text": "Seeing random crashes when opening settings.",
+    "channel": "in_app"
+  },
+  {
+    "id": 6,
+    "text": "Neutral — still exploring the new UI.",
+    "channel": "survey"
+  },
+  {
+    "id": 7,
+    "text": "Payment page spinner hangs forever then errors.",
+    "channel": "support"
+  },
+  {
+    "id": 8,
+    "text": "Positive: analytics dashboard loads faster for me.",
+    "channel": "email"
+  },
+  {
+    "id": 9,
+    "text": "Negative: battery drain seems higher since launch.",
+    "channel": "store_review"
+  },
+  {
+    "id": 10,
+    "text": "Crashes on settings — happens every time on my Pixel 6.",
+    "channel": "support"
+  },
+  {
+    "id": 11,
+    "text": "The tooltip on step 3 is misleading.",
+    "channel": "in_app"
+  },
+  {
+    "id": 12,
+    "text": "Really happy with the new funnel; conversion feels easier.",
+    "channel": "survey"
+  },
+  {
+    "id": 13,
+    "text": "Latency is awful during peak hours.",
+    "channel": "twitter"
+  },
+  {
+    "id": 14,
+    "text": "Support ticket: cannot complete purchase, error code PAY-4401.",
+    "channel": "support"
+  },
+  {
+    "id": 15,
+    "text": "Outlier: I think the CEO should wear more purple ties. Unrelated but true.",
+    "channel": "survey"
+  },
+  {
+    "id": 16,
+    "text": "Mixed feelings — better for new users, confusing for veterans.",
+    "channel": "in_app"
+  },
+  {
+    "id": 17,
+    "text": "Seeing duplicate charges on my statement — please investigate.",
+    "channel": "support"
+  },
+  {
+    "id": 18,
+    "text": "App crashed when I toggled dark mode.",
+    "channel": "store_review"
+  },
+  {
+    "id": 19,
+    "text": "Neutral feedback: fonts are fine.",
+    "channel": "survey"
+  },
+  {
+    "id": 20,
+    "text": "Payment failed — this never happened before the release.",
+    "channel": "email"
+  },
+  {
+    "id": 21,
+    "text": "Positive: customer support response was fast.",
+    "channel": "email"
+  },
+  {
+    "id": 22,
+    "text": "Home screen jank is real; scrolling stutters.",
+    "channel": "store_review"
+  },
+  {
+    "id": 23,
+    "text": "Crashes on settings again — same as others reported.",
+    "channel": "in_app"
+  },
+  {
+    "id": 24,
+    "text": "Delighted with the new checklist; onboarding is smoother.",
+    "channel": "survey"
+  },
+  {
+    "id": 25,
+    "text": "Error rate seems higher for enterprise SSO users (anecdotal).",
+    "channel": "slack_internal"
+  },
+  {
+    "id": 26,
+    "text": "Payments work for me — maybe intermittent?",
+    "channel": "twitter"
+  },
+  {
+    "id": 27,
+    "text": "Negative: p95 feels bad; pages load slowly.",
+    "channel": "in_app"
+  },
+  {
+    "id": 28,
+    "text": "Support queue is longer than usual — waited 2 hours.",
+    "channel": "support"
+  },
+  {
+    "id": 29,
+    "text": "Positive: feature adoption funnel is intuitive.",
+    "channel": "survey"
+  },
+  {
+    "id": 30,
+    "text": "Rollback would hurt morale but quality is slipping.",
+    "channel": "slack_internal"
+  },
+  {
+    "id": 31,
+    "text": "Churn risk: enterprise pilot reported reliability concerns.",
+    "channel": "email"
+  },
+  {
+    "id": 32,
+    "text": "Love the microcopy changes on the paywall.",
+    "channel": "in_app"
+  },
+  {
+    "id": 33,
+    "text": "Seeing SSL warnings in corporate network — might be us or them.",
+    "channel": "support"
+  },
+  {
+    "id": 34,
+    "text": "Crash on settings is blocking me from changing notifications.",
+    "channel": "store_review"
+  },
+  { "id": 35, "text": "Neutral: no strong opinion yet.", "channel": "survey" },
+  {
+    "id": 36,
+    "text": "Payment failure cluster seems correlated with EU region.",
+    "channel": "slack_internal"
+  },
+  {
+    "id": 37,
+    "text": "Positive: retention feels stickier for my team.",
+    "channel": "email"
+  },
+  {
+    "id": 38,
+    "text": "Negative: support tickets piling up — users are angry.",
+    "channel": "twitter"
+  },
+  {
+    "id": 39,
+    "text": "Outlier: I want a pony-themed loading animation.",
+    "channel": "survey"
+  },
+  {
+    "id": 40,
+    "text": "Overall the launch direction is right but execution needs hardening.",
+    "channel": "slack_internal"
+  }
+]
